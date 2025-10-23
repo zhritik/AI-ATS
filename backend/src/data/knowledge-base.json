@@ -1,0 +1,340 @@
+{
+  "categories": {
+    "reading": {
+      "lowTech": [
+        {
+          "name": "Colored Overlays",
+          "description": "Transparent colored sheets placed over text to reduce visual stress",
+          "cost": "$5-15",
+          "availability": "Widely available",
+          "pros": ["Inexpensive", "Easy to use", "Immediate effect"],
+          "cons": ["Limited effectiveness", "May not work for all users"]
+        },
+        {
+          "name": "Reading Rulers",
+          "description": "Straight edges to help track lines while reading",
+          "cost": "$2-10",
+          "availability": "Widely available",
+          "pros": ["Very inexpensive", "Simple to use", "Portable"],
+          "cons": ["Basic functionality", "May slow reading speed"]
+        },
+        {
+          "name": "Highlighter Pens",
+          "description": "Colored markers to emphasize important text",
+          "cost": "$3-8",
+          "availability": "Widely available",
+          "pros": ["Inexpensive", "Familiar tool", "Portable"],
+          "cons": ["Permanent marking", "May damage books"]
+        }
+      ],
+      "midTech": [
+        {
+          "name": "Read&Write Chrome Extension",
+          "description": "Text-to-speech and reading support tool",
+          "cost": "Free-$145/year",
+          "availability": "Online subscription",
+          "pros": ["Multiple features", "Cloud sync", "Regular updates"],
+          "cons": ["Requires internet", "Subscription cost"]
+        },
+        {
+          "name": "Natural Reader",
+          "description": "Text-to-speech software with natural voices",
+          "cost": "$99-199/year",
+          "availability": "Online/Desktop",
+          "pros": ["High-quality voices", "Multiple formats", "Mobile app"],
+          "cons": ["Annual subscription", "Requires device"]
+        },
+        {
+          "name": "Kurzweil 3000",
+          "description": "Comprehensive reading and writing support",
+          "cost": "$395-995",
+          "availability": "Desktop/Online",
+          "pros": ["Comprehensive features", "Proven effectiveness", "Professional support"],
+          "cons": ["High cost", "Learning curve", "Device dependent"]
+        }
+      ],
+      "highTech": [
+        {
+          "name": "Bookshare",
+          "description": "Digital library of accessible books",
+          "cost": "Free for qualified users",
+          "availability": "Online platform",
+          "pros": ["Large library", "Free access", "Multiple formats"],
+          "cons": ["Requires qualification", "Internet dependent"]
+        },
+        {
+          "name": "Learning Ally",
+          "description": "Audiobook service with human narration",
+          "cost": "$135/year",
+          "availability": "Online platform",
+          "pros": ["Human narration", "Large selection", "Mobile access"],
+          "cons": ["Annual cost", "Requires internet"]
+        }
+      ]
+    },
+    "writing": {
+      "lowTech": [
+        {
+          "name": "Graphic Organizers",
+          "description": "Visual templates to structure writing",
+          "cost": "$5-20",
+          "availability": "Print/Download",
+          "pros": ["Inexpensive", "Visual support", "Flexible"],
+          "cons": ["Paper-based", "Limited interactivity"]
+        },
+        {
+          "name": "Pencil Grips",
+          "description": "Ergonomic tools to improve writing comfort",
+          "cost": "$3-15",
+          "availability": "Widely available",
+          "pros": ["Inexpensive", "Easy to use", "Immediate effect"],
+          "cons": ["Limited impact", "May not fit all hands"]
+        },
+        {
+          "name": "Raised Line Paper",
+          "description": "Paper with tactile lines for better writing control",
+          "cost": "$8-25",
+          "availability": "Specialty stores",
+          "pros": ["Tactile feedback", "Improves letter formation", "Reusable"],
+          "cons": ["Higher cost than regular paper", "Limited availability"]
+        }
+      ],
+      "midTech": [
+        {
+          "name": "Co:Writer",
+          "description": "Word prediction and grammar support",
+          "cost": "$150-300/year",
+          "availability": "Online/Desktop",
+          "pros": ["Word prediction", "Grammar support", "Multiple platforms"],
+          "cons": ["Annual subscription", "Requires device"]
+        },
+        {
+          "name": "Google Voice Typing",
+          "description": "Speech-to-text functionality",
+          "cost": "Free",
+          "availability": "Google Docs",
+          "pros": ["Free", "Easy to use", "Integrated with Google"],
+          "cons": ["Requires internet", "Accuracy varies", "Limited offline use"]
+        },
+        {
+          "name": "Grammarly EDU",
+          "description": "Grammar and writing enhancement tool",
+          "cost": "$12-30/month",
+          "availability": "Online/Browser extension",
+          "pros": ["Real-time feedback", "Multiple platforms", "Educational features"],
+          "cons": ["Monthly subscription", "Requires internet"]
+        }
+      ],
+      "highTech": [
+        {
+          "name": "Dragon NaturallySpeaking",
+          "description": "Advanced speech recognition software",
+          "cost": "$200-500",
+          "availability": "Desktop",
+          "pros": ["High accuracy", "Voice commands", "Professional features"],
+          "cons": ["High cost", "Requires training", "Device dependent"]
+        },
+        {
+          "name": "Ginger Software",
+          "description": "Comprehensive writing assistance",
+          "cost": "$20-40/month",
+          "availability": "Online/Desktop",
+          "pros": ["Multiple features", "Real-time correction", "Learning support"],
+          "cons": ["Monthly cost", "Requires internet"]
+        }
+      ]
+    },
+    "communication": {
+      "lowTech": [
+        {
+          "name": "Picture Communication Cards",
+          "description": "Visual cards for non-verbal communication",
+          "cost": "$10-50",
+          "availability": "Specialty stores",
+          "pros": ["Inexpensive", "Visual support", "Portable"],
+          "cons": ["Limited vocabulary", "Requires training"]
+        },
+        {
+          "name": "Communication Boards",
+          "description": "Static boards with symbols for communication",
+          "cost": "$20-100",
+          "availability": "Specialty stores",
+          "pros": ["Durable", "Customizable", "No batteries"],
+          "cons": ["Limited flexibility", "Requires pointing"]
+        }
+      ],
+      "midTech": [
+        {
+          "name": "Proloquo2Go",
+          "description": "AAC app for iOS devices",
+          "cost": "$249.99",
+          "availability": "iOS App Store",
+          "pros": ["Comprehensive", "Customizable", "Portable"],
+          "cons": ["High cost", "iOS only", "Requires device"]
+        },
+        {
+          "name": "TouchChat HD",
+          "description": "AAC app with symbol-based communication",
+          "cost": "$149.99",
+          "availability": "iOS App Store",
+          "pros": ["Symbol support", "Customizable", "Voice output"],
+          "cons": ["iOS only", "High cost", "Learning curve"]
+        }
+      ],
+      "highTech": [
+        {
+          "name": "Tobii Dynavox",
+          "description": "Eye-tracking communication device",
+          "cost": "$3000-8000",
+          "availability": "Specialty providers",
+          "pros": ["Eye-tracking", "High-tech", "Comprehensive"],
+          "cons": ["Very expensive", "Requires assessment", "Complex setup"]
+        }
+      ]
+    },
+    "access": {
+      "lowTech": [
+        {
+          "name": "Large Print Materials",
+          "description": "Books and documents with enlarged text",
+          "cost": "$15-30",
+          "availability": "Libraries/Bookstores",
+          "pros": ["Simple solution", "No technology needed", "Widely available"],
+          "cons": ["Limited selection", "Higher cost", "Bulkier"]
+        },
+        {
+          "name": "Magnifying Glasses",
+          "description": "Optical devices to enlarge text and images",
+          "cost": "$5-50",
+          "availability": "Widely available",
+          "pros": ["Inexpensive", "Portable", "Simple to use"],
+          "cons": ["Limited magnification", "May cause eye strain"]
+        }
+      ],
+      "midTech": [
+        {
+          "name": "Screen Magnification Software",
+          "description": "Software to enlarge screen content",
+          "cost": "$200-400",
+          "availability": "Desktop software",
+          "pros": ["Adjustable magnification", "Multiple features", "Customizable"],
+          "cons": ["Requires computer", "Learning curve", "Cost"]
+        },
+        {
+          "name": "Voice Control Software",
+          "description": "Software for hands-free computer control",
+          "cost": "$100-300",
+          "availability": "Desktop software",
+          "pros": ["Hands-free operation", "Multiple commands", "Customizable"],
+          "cons": ["Requires training", "Accuracy varies", "Cost"]
+        }
+      ],
+      "highTech": [
+        {
+          "name": "Eye-Tracking Systems",
+          "description": "Advanced systems for eye-controlled computer access",
+          "cost": "$2000-10000",
+          "availability": "Specialty providers",
+          "pros": ["Hands-free", "High precision", "Comprehensive"],
+          "cons": ["Very expensive", "Complex setup", "Requires training"]
+        }
+      ]
+    },
+    "organization": {
+      "lowTech": [
+        {
+          "name": "Planners and Calendars",
+          "description": "Physical tools for time and task management",
+          "cost": "$5-25",
+          "availability": "Widely available",
+          "pros": ["Inexpensive", "No batteries", "Familiar format"],
+          "cons": ["Easy to lose", "Limited features", "Not portable"]
+        },
+        {
+          "name": "Color-Coded Folders",
+          "description": "Organizational system using colors",
+          "cost": "$10-30",
+          "availability": "Office supply stores",
+          "pros": ["Visual organization", "Inexpensive", "Customizable"],
+          "cons": ["Requires maintenance", "Limited capacity"]
+        }
+      ],
+      "midTech": [
+        {
+          "name": "Google Calendar",
+          "description": "Online calendar with reminders and sharing",
+          "cost": "Free",
+          "availability": "Online platform",
+          "pros": ["Free", "Cloud sync", "Multiple features"],
+          "cons": ["Requires internet", "Privacy concerns"]
+        },
+        {
+          "name": "Todoist",
+          "description": "Task management application",
+          "cost": "Free-$5/month",
+          "availability": "Online/Mobile",
+          "pros": ["Multiple platforms", "Collaboration", "Reminders"],
+          "cons": ["Requires internet", "Subscription for premium"]
+        }
+      ],
+      "highTech": [
+        {
+          "name": "Smart Home Assistants",
+          "description": "Voice-controlled organization and reminders",
+          "cost": "$50-200",
+          "availability": "Electronics stores",
+          "pros": ["Voice control", "Multiple features", "Integration"],
+          "cons": ["Privacy concerns", "Requires internet", "Learning curve"]
+        }
+      ]
+    },
+    "math": {
+      "lowTech": [
+        {
+          "name": "Manipulatives",
+          "description": "Physical objects for hands-on math learning",
+          "cost": "$10-50",
+          "availability": "Educational stores",
+          "pros": ["Tactile learning", "Visual support", "Inexpensive"],
+          "cons": ["Limited to basic concepts", "Storage requirements"]
+        },
+        {
+          "name": "Number Lines",
+          "description": "Visual tools for number relationships",
+          "cost": "$5-20",
+          "availability": "Educational stores",
+          "pros": ["Visual support", "Inexpensive", "Portable"],
+          "cons": ["Limited functionality", "Basic concepts only"]
+        }
+      ],
+      "midTech": [
+        {
+          "name": "Khan Academy",
+          "description": "Free online math learning platform",
+          "cost": "Free",
+          "availability": "Online platform",
+          "pros": ["Free", "Comprehensive", "Self-paced"],
+          "cons": ["Requires internet", "Screen time"]
+        },
+        {
+          "name": "Mathway",
+          "description": "Math problem-solving app",
+          "cost": "Free-$9.99/month",
+          "availability": "Online/Mobile",
+          "pros": ["Step-by-step solutions", "Multiple subjects", "Mobile app"],
+          "cons": ["Subscription for premium", "May reduce learning"]
+        }
+      ],
+      "highTech": [
+        {
+          "name": "Desmos Graphing Calculator",
+          "description": "Advanced online graphing calculator",
+          "cost": "Free",
+          "availability": "Online platform",
+          "pros": ["Free", "Advanced features", "Collaborative"],
+          "cons": ["Requires internet", "Learning curve"]
+        }
+      ]
+    }
+  }
+}
